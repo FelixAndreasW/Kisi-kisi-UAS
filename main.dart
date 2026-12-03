@@ -59,10 +59,9 @@ void main() {
         );
 
         if (inputdiskon > 0) {
-          produkbaru.sethargadiskon = produkbaru.hargaDiskon(
-            inputdiskon,
-            produkbaru.getharga,
-          );
+          var diskon = produkbaru.hargaDiskon(
+            inputdiskon, produkbaru.getharga);
+          produkbaru.sethargadiskon = diskon;
         }
         katalog.add(produkbaru);
 
